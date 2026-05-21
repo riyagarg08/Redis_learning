@@ -13,7 +13,3 @@ A beginner Redis caching project using Node.js and Express.
 
 ---
 
-## Installation
-
-```bash
-npm install
